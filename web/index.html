@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ray Peat archive — search</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <header class="site">
+      <h1>Ray Peat archive</h1>
+      <p class="sub">
+        Full-text search of every article at
+        <a href="https://raypeat.com/articles/" target="_blank" rel="noopener"
+          >raypeat.com</a
+        >.
+      </p>
+    </header>
+
+    <section class="search" aria-label="Search">
+      <div class="bar">
+        <input
+          id="q"
+          type="search"
+          placeholder="Search for a word or phrase…"
+          autocomplete="off"
+          spellcheck="false"
+          disabled
+        />
+        <label class="toggle" title="Fuzzy: tolerate typos &amp; word reorder">
+          <input id="fuzzy" type="checkbox" />
+          <span>Fuzzy</span>
+        </label>
+      </div>
+      <p id="status" class="status">Loading archive…</p>
+    </section>
+
+    <main id="results" class="results" aria-live="polite"></main>
+
+    <footer class="site">
+      Content © Ray Peat / raypeat.com. This is an unofficial search index.
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
